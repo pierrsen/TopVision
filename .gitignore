@@ -1,0 +1,25 @@
+# Videos and large data stay out of git
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+*.avi
+data/
+videos/
+output/
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.mlmodel
+weights/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
